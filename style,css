@@ -1,3 +1,19 @@
-body{
-   background-color: red:
+body {
+   background-color: burlywood:(235, 0, 34);
+   Color: blue;
+   Font-Family: bisque;
+   Margin: 0px;
+}
+h1{
+color: brown;
+font-size: 40px; 
+}
+P{
+   font-size: 25px;
+}
+header{
+   border-bottom:rgb(127, 1, 127);
+   margin: 2x;
+   padding: 10px;
+   color: fuchsia;
 }
